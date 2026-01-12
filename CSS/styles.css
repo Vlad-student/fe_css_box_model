@@ -14,8 +14,11 @@ body {
     /*    border-style: solid;*/
     /*    border-color: black;*/
     border: 10px solid red;
-    border-radius: 30px;
 
+    border-top-left-radius: 30px;
+    border-top-right-radius: 60px;
+    border-bottom-right-radius: 120px;
+    border-bottom-left-radius: 240px;
     /*    border-top: 30px dotted blue;*/
     /*    border-right: 20px solid green;*/
     /*    border-bottom: 4px solid red;*/
